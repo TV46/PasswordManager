@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.15)
-project(vault_test)
+project(PasswordManager)
 
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -7,8 +7,8 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 find_package(PkgConfig REQUIRED)
 pkg_check_modules(SODIUM REQUIRED libsodium)
 
-add_executable(vault_test main.cpp)
+add_executable(PasswordManager main.cpp)
 
-target_include_directories(vault_test PRIVATE ${SODIUM_INCLUDE_DIRS})
-target_link_libraries(vault_test PRIVATE ${SODIUM_LIBRARIES})
-target_link_directories(vault_test PRIVATE ${SODIUM_LIBRARY_DIRS})
+target_include_directories(PasswordManager PRIVATE ${SODIUM_INCLUDE_DIRS})
+target_link_libraries(PasswordManager PRIVATE ${SODIUM_LIBRARIES})
+target_link_directories(PasswordManager PRIVATE ${SODIUM_LIBRARY_DIRS})
